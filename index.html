@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Title-->
+    <title>String Methods</title>
+    <!--Favorite Icon-->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <!--Font-->
+    <link href="https://fonts.cdnfonts.com/css/co-headline" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+    <!--css Link-->
+    <link rel="stylesheet" href="./style.css">
+    <!-- Font Awsome CND Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header></header>
+    <main>
+        <section class="string  componentSpacing ">
+            <div class="stringContainer screenSize ">
+                <div class="stringBodyone grid-1">
+                    <div class="stringBlockone dflex">
+                        <div class="stringBoxone">
+                            <h1>STRING</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="stringBodytwo grid-1">
+                    <div class="stringBlocktwo dflex">
+                        <div class="stringBoxtwo dflex">
+                            <form id="stringForm">
+                                <div class="formGroup">
+                                    <label for="string"></label>
+                                    <input type="text" id="string" name="string" placeholder="Enter Value">
+                                </div>
+                                <div class="stringButton grid-3">
+                                    <button type="button" onclick="getLength()">Length</button>
+                                    <button type="button" onclick="replaceText()">Replace</button>
+                                    <button type="button" onclick="getIndexOf()">IndexOf</button>
+                                    <button type="button" onclick="checkStartWith()">Startwith</button>
+                                    <button type="button" onclick="checkEndWith()">Endwith</button>
+                                    <button type="button" onclick="convertUpper()">ToUppercase</button>
+                                    <button type="button" onclick="convertLower()">ToLowercase</button>
+                                    <button type="button" onclick="searchText()">Search</button>
+                                    <button type="button" onclick="concatText()">Concat</button>
+                                    <button type="button" onclick="trimText()">Trim</button>
+                                    <button type="button" onclick="sliceText()">Slice</button>
+                                </div>
+                                <div class="result">
+                                    <label for="result"></label>
+                                    <input type="text" id="result" readonly placeholder="Result:">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
